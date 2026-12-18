@@ -1,0 +1,35 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>::: DIO :::</title>
+</head>
+<body>
+	<script>
+		//Onde está errado:
+		let vitorias = parseInt(prompt('Quantas vitórias você têm?'));
+		let derrotas = parseInt(prompt('Quantas derrotas você têm?'));
+		let saldo = vitorias - derrotas;
+		alert('O Herói tem um saldo de ' + saldo + ' e está no nível de ' + rankeamento(saldo));
+		
+		function rankeamento(clasificacao){
+			if (clasificacao > 100){
+				return('Imortal')
+			} else if (clasificacao > 90){
+				return('Lendário')
+			} else if (clasificacao > 80){
+				return('Diamante')
+			} else if (clasificacao > 50){
+				return('Ouro')
+			} else if (clasificacao > 20){
+				return('Prata')
+			} else if (clasificacao > 10){
+				return('Bronze')
+			} else {
+				return('Ferro')
+			}
+		}
+	</script>	
+</body>
+</html>
